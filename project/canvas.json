@@ -1,0 +1,189 @@
+{
+  "v": 3,
+  "attachments": {},
+  "boards": {
+    "Dashboard.dc.html": {
+      "h": 844,
+      "radius": 44,
+      "title": "Admin: Dashboard",
+      "w": 390,
+      "x": 2820,
+      "y": 0
+    },
+    "Giftee.dc.html": {
+      "h": 844,
+      "radius": 44,
+      "title": "Participant: Your giftee",
+      "w": 390,
+      "x": 3760,
+      "y": 1210
+    },
+    "Invalid.dc.html": {
+      "h": 844,
+      "radius": 44,
+      "title": "Participant: Broken link",
+      "w": 390,
+      "x": 4230,
+      "y": 1210
+    },
+    "Landing.dc.html": {
+      "h": 844,
+      "radius": 44,
+      "title": "Participant: Invite",
+      "w": 390,
+      "x": 0,
+      "y": 1210
+    },
+    "Main.dc.html": {
+      "h": 844,
+      "radius": 44,
+      "title": "Admin: Welcome",
+      "w": 390,
+      "x": 0,
+      "y": 0
+    },
+    "Members.dc.html": {
+      "h": 844,
+      "radius": 44,
+      "title": "Admin: Add members",
+      "w": 390,
+      "x": 940,
+      "y": 0
+    },
+    "PickName.dc.html": {
+      "h": 844,
+      "radius": 44,
+      "title": "Participant: Pick your name",
+      "w": 390,
+      "x": 470,
+      "y": 1210
+    },
+    "Pin.dc.html": {
+      "h": 844,
+      "radius": 44,
+      "title": "Participant: Enter PIN",
+      "w": 390,
+      "x": 940,
+      "y": 1210
+    },
+    "Pins.dc.html": {
+      "h": 844,
+      "radius": 44,
+      "title": "Admin: Set PINs",
+      "w": 390,
+      "x": 1410,
+      "y": 0
+    },
+    "Questions.dc.html": {
+      "h": 844,
+      "radius": 44,
+      "title": "Admin: Questionnaire",
+      "w": 390,
+      "x": 1880,
+      "y": 0
+    },
+    "Quiz.dc.html": {
+      "h": 844,
+      "radius": 44,
+      "title": "Participant: Questionnaire",
+      "w": 390,
+      "x": 2350,
+      "y": 1210
+    },
+    "Reveal.dc.html": {
+      "h": 844,
+      "radius": 44,
+      "title": "Participant: Reveal",
+      "w": 390,
+      "x": 3290,
+      "y": 1210
+    },
+    "SetPin.dc.html": {
+      "h": 844,
+      "radius": 44,
+      "title": "Participant: Set your PIN",
+      "w": 390,
+      "x": 1880,
+      "y": 1210
+    },
+    "Setup.dc.html": {
+      "h": 844,
+      "radius": 44,
+      "title": "Admin: Group details",
+      "w": 390,
+      "x": 470,
+      "y": 0
+    },
+    "Share.dc.html": {
+      "h": 844,
+      "radius": 44,
+      "title": "Admin: Share",
+      "w": 390,
+      "x": 2350,
+      "y": 0
+    },
+    "Waiting.dc.html": {
+      "h": 844,
+      "radius": 44,
+      "title": "Participant: Waiting",
+      "w": 390,
+      "x": 2820,
+      "y": 1210
+    },
+    "WrongPin.dc.html": {
+      "h": 844,
+      "radius": 44,
+      "title": "Participant: Wrong PIN",
+      "w": 390,
+      "x": 1410,
+      "y": 1210
+    }
+  },
+  "createdOnFiles": {
+    "at": "2026-12-09T10:30:00Z",
+    "v": 1
+  },
+  "designSystems": [],
+  "launch": {
+    "view": "canvas"
+  },
+  "notes": {
+    "a": {
+      "kind": "title1",
+      "maxW": 3200,
+      "text": "Admin flow",
+      "w": 240,
+      "x": 0,
+      "y": -260
+    },
+    "p": {
+      "kind": "title1",
+      "maxW": 4600,
+      "text": "Participant flow",
+      "w": 240,
+      "x": 0,
+      "y": 950
+    }
+  },
+  "order": [
+    "Main.dc.html",
+    "Setup.dc.html",
+    "Members.dc.html",
+    "Pins.dc.html",
+    "Questions.dc.html",
+    "Share.dc.html",
+    "Dashboard.dc.html",
+    "Landing.dc.html",
+    "PickName.dc.html",
+    "Pin.dc.html",
+    "WrongPin.dc.html",
+    "SetPin.dc.html",
+    "Quiz.dc.html",
+    "Waiting.dc.html",
+    "Reveal.dc.html",
+    "Giftee.dc.html",
+    "Invalid.dc.html"
+  ],
+  "pages": [],
+  "title": "Secret Santa: screens"
+}
