@@ -1,0 +1,12 @@
+{
+  "name": "secret-santa-claude",
+  "version": "1.0.0",
+  "description": "A mobile-first Secret Santa web app: set up a group, share PINs, collect wish lists and draw names.",
+  "type": "module",
+  "private": true,
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  }
+}
